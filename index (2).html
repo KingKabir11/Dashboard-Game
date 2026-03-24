@@ -1,0 +1,419 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NEXUS MARKET — Seller Dashboard</title>
+<link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;900&family=Rajdhani:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="shell">
+
+  <!-- TOPBAR -->
+  <header class="topbar">
+    <div class="logo">NEXUS<span>MKT</span></div>
+    <div class="topbar-badge">● LIVE</div>
+    <div class="topbar-search">
+      <span class="search-icon">⌕</span>
+      <input type="text" placeholder="Search games, orders, players...">
+    </div>
+    <div class="topbar-actions">
+      <button class="btn btn-orange">+ LIST GAME</button>
+      <button class="notif-btn">🔔<span class="notif-dot"></span></button>
+      <div class="avatar">NX</div>
+    </div>
+  </header>
+
+  <!-- SIDEBAR -->
+  <nav class="sidebar">
+    <div class="nav-section">
+      <div class="nav-label">Main</div>
+      <div class="nav-item active">
+        <span class="nav-icon">◈</span> Dashboard
+      </div>
+      <div class="nav-item">
+        <span class="nav-icon">◧</span> My Listings
+        <span class="nav-badge">24</span>
+      </div>
+      <div class="nav-item">
+        <span class="nav-icon">◫</span> Orders
+        <span class="nav-badge">7</span>
+      </div>
+      <div class="nav-item">
+        <span class="nav-icon">◩</span> Analytics
+      </div>
+    </div>
+    <hr class="sidebar-divider">
+    <div class="nav-section">
+      <div class="nav-label">Store</div>
+      <div class="nav-item"><span class="nav-icon">◉</span> Inventory</div>
+      <div class="nav-item"><span class="nav-icon">◎</span> Promotions</div>
+      <div class="nav-item"><span class="nav-icon">◐</span> Reviews</div>
+      <div class="nav-item"><span class="nav-icon">◑</span> Payouts</div>
+    </div>
+    <hr class="sidebar-divider">
+    <div class="nav-section">
+      <div class="nav-label">Account</div>
+      <div class="nav-item"><span class="nav-icon">◻</span> Settings</div>
+      <div class="nav-item"><span class="nav-icon">◼</span> Support</div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <main class="main">
+    <div class="page-header">
+      <div>
+        <div class="page-title">SELLER DASHBOARD</div>
+        <div class="page-sub">Loading...</div>
+      </div>
+      <div style="display:flex;gap:10px;">
+        <button class="btn btn-primary">↓ EXPORT</button>
+      </div>
+    </div>
+
+    <!-- KPI CARDS -->
+    <div class="kpi-grid">
+      <div class="kpi-card cyan">
+        <span class="kpi-icon">💰</span>
+        <div class="kpi-label">Revenue (MTD)</div>
+        <div class="kpi-value">$48,290</div>
+        <div class="kpi-change up">▲ 18.4%<span class="kpi-change-sub">vs last month</span></div>
+      </div>
+      <div class="kpi-card orange">
+        <span class="kpi-icon">🛒</span>
+        <div class="kpi-label">Total Orders</div>
+        <div class="kpi-value">1,347</div>
+        <div class="kpi-change up">▲ 9.2%<span class="kpi-change-sub">vs last month</span></div>
+      </div>
+      <div class="kpi-card green">
+        <span class="kpi-icon">🎮</span>
+        <div class="kpi-label">Active Listings</div>
+        <div class="kpi-value">24</div>
+        <div class="kpi-change down">▼ 2<span class="kpi-change-sub">vs last month</span></div>
+      </div>
+      <div class="kpi-card purple">
+        <span class="kpi-icon">⭐</span>
+        <div class="kpi-label">Avg Rating</div>
+        <div class="kpi-value">4.87</div>
+        <div class="kpi-change up">▲ 0.12<span class="kpi-change-sub">vs last month</span></div>
+      </div>
+    </div>
+
+    <!-- MID ROW -->
+    <div class="mid-row">
+
+      <!-- Revenue Chart -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">Revenue Overview</div>
+          <div class="panel-action">View all →</div>
+        </div>
+        <div class="chart-wrap">
+          <div class="chart-tabs">
+            <div class="chart-tab active">7D</div>
+            <div class="chart-tab">1M</div>
+            <div class="chart-tab">3M</div>
+            <div class="chart-tab">1Y</div>
+          </div>
+          <svg class="chart" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <linearGradient id="chartGrad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.25"/>
+                <stop offset="100%" stop-color="#00e5ff" stop-opacity="0"/>
+              </linearGradient>
+              <filter id="glow">
+                <feGaussianBlur stdDeviation="2" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <!-- Grid lines -->
+            <line x1="0" y1="180" x2="640" y2="180" stroke="#1e2d3d" stroke-width="1"/>
+            <line x1="0" y1="130" x2="640" y2="130" stroke="#1e2d3d" stroke-width="1"/>
+            <line x1="0" y1="80"  x2="640" y2="80"  stroke="#1e2d3d" stroke-width="1"/>
+            <line x1="0" y1="30"  x2="640" y2="30"  stroke="#1e2d3d" stroke-width="1"/>
+            <!-- Y labels -->
+            <text x="4" y="185" fill="#5a7a9a" font-size="10" font-family="Rajdhani">$0</text>
+            <text x="4" y="135" fill="#5a7a9a" font-size="10" font-family="Rajdhani">$15k</text>
+            <text x="4" y="85"  fill="#5a7a9a" font-size="10" font-family="Rajdhani">$30k</text>
+            <text x="4" y="35"  fill="#5a7a9a" font-size="10" font-family="Rajdhani">$45k</text>
+            <!-- Area fill -->
+            <path d="M50,145 C100,130 130,110 190,90 C240,72 270,105 330,78 C380,56 420,82 490,50 C530,38 570,60 620,45 L620,180 L50,180 Z"
+                  fill="url(#chartGrad)"/>
+            <!-- Line -->
+            <path d="M50,145 C100,130 130,110 190,90 C240,72 270,105 330,78 C380,56 420,82 490,50 C530,38 570,60 620,45"
+                  fill="none" stroke="#00e5ff" stroke-width="2.5" filter="url(#glow)"/>
+            <!-- Bars (Volume) -->
+            <rect x="50"  y="160" width="22" height="20" rx="2" fill="rgba(0,229,255,0.15)"/>
+            <rect x="140" y="155" width="22" height="25" rx="2" fill="rgba(0,229,255,0.15)"/>
+            <rect x="230" y="150" width="22" height="30" rx="2" fill="rgba(0,229,255,0.15)"/>
+            <rect x="320" y="145" width="22" height="35" rx="2" fill="rgba(0,229,255,0.15)"/>
+            <rect x="410" y="148" width="22" height="32" rx="2" fill="rgba(0,229,255,0.15)"/>
+            <rect x="500" y="138" width="22" height="42" rx="2" fill="rgba(0,229,255,0.22)"/>
+            <rect x="595" y="135" width="22" height="45" rx="2" fill="rgba(0,229,255,0.25)"/>
+            <!-- Dots on line -->
+            <circle cx="50"  cy="145" r="4" fill="#080b10" stroke="#00e5ff" stroke-width="2"/>
+            <circle cx="190" cy="90"  r="4" fill="#080b10" stroke="#00e5ff" stroke-width="2"/>
+            <circle cx="330" cy="78"  r="4" fill="#080b10" stroke="#00e5ff" stroke-width="2"/>
+            <circle cx="490" cy="50"  r="4" fill="#080b10" stroke="#00e5ff" stroke-width="2"/>
+            <circle cx="620" cy="45"  r="5" fill="#00e5ff" stroke="#00e5ff" stroke-width="2" filter="url(#glow)"/>
+            <!-- X labels -->
+            <text x="44"  y="200" fill="#5a7a9a" font-size="10" font-family="Rajdhani">Mon</text>
+            <text x="182" y="200" fill="#5a7a9a" font-size="10" font-family="Rajdhani">Tue</text>
+            <text x="321" y="200" fill="#5a7a9a" font-size="10" font-family="Rajdhani">Wed</text>
+            <text x="480" y="200" fill="#5a7a9a" font-size="10" font-family="Rajdhani">Thu</text>
+            <text x="610" y="200" fill="#00e5ff" font-size="10" font-family="Rajdhani">Today</text>
+            <!-- Current value callout -->
+            <rect x="565" y="18" width="72" height="24" rx="3" fill="#00e5ff" opacity="0.9"/>
+            <text x="601" y="34" fill="#080b10" font-size="11" font-family="Orbitron" font-weight="700" text-anchor="middle">$7,840</text>
+          </svg>
+        </div>
+      </div>
+
+      <!-- Activity -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">Live Activity</div>
+          <div class="panel-action">All →</div>
+        </div>
+        <div class="activity-list">
+          <div class="activity-item">
+            <div class="activity-dot dot-green"></div>
+            <div class="activity-content">
+              <div class="activity-text"><strong>xXDarkLordXx</strong> purchased Elden Ring DLC</div>
+              <div class="activity-time">Just now</div>
+            </div>
+            <div class="activity-amt" style="color:var(--green)">+$24.99</div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot dot-cyan"></div>
+            <div class="activity-content">
+              <div class="activity-text"><strong>StarViper_9</strong> wishlist-added Halo Infinite</div>
+              <div class="activity-time">2 min ago</div>
+            </div>
+            <div class="activity-amt" style="color:var(--text-dim)">—</div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot dot-orange"></div>
+            <div class="activity-content">
+              <div class="activity-text">New <strong>5★ review</strong> on Cyberpunk 2077</div>
+              <div class="activity-time">11 min ago</div>
+            </div>
+            <div class="activity-amt" style="color:var(--yellow)">★★★★★</div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot dot-green"></div>
+            <div class="activity-content">
+              <div class="activity-text"><strong>PlayerOne99</strong> purchased Battlefield 2042</div>
+              <div class="activity-time">24 min ago</div>
+            </div>
+            <div class="activity-amt" style="color:var(--green)">+$39.99</div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot dot-purple"></div>
+            <div class="activity-content">
+              <div class="activity-text">Payout of <strong>$1,240.00</strong> processed</div>
+              <div class="activity-time">1 hr ago</div>
+            </div>
+            <div class="activity-amt" style="color:var(--purple)">✓ SENT</div>
+          </div>
+          <div class="activity-item">
+            <div class="activity-dot dot-red"></div>
+            <div class="activity-content">
+              <div class="activity-text"><strong>Ghost_Runner</strong> refund requested — Forza</div>
+              <div class="activity-time">2 hr ago</div>
+            </div>
+            <div class="activity-amt" style="color:var(--red)">-$29.99</div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- BOTTOM ROW -->
+    <div class="bottom-row">
+
+      <!-- Top Games Table -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">Top Selling Games</div>
+          <div class="panel-action">Manage →</div>
+        </div>
+        <table class="table">
+          <thead>
+            <tr>
+              <th>GAME</th>
+              <th>SALES</th>
+              <th>TREND</th>
+              <th>STATUS</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>
+                <div class="game-info">
+                  <div class="game-thumb" style="background:rgba(0,229,255,0.08);">🎮</div>
+                  <div>
+                    <div class="game-name">Elden Ring</div>
+                    <div class="game-genre">Action RPG</div>
+                  </div>
+                </div>
+              </td>
+              <td style="font-family:'Orbitron',sans-serif;font-size:13px;color:var(--text-bright)">342</td>
+              <td>
+                <svg class="sparkline" viewBox="0 0 80 32">
+                  <polyline points="0,28 15,22 25,18 35,12 50,8 65,4 80,2" fill="none" stroke="#00ff87" stroke-width="2"/>
+                </svg>
+              </td>
+              <td><span class="badge badge-active">ACTIVE</span></td>
+            </tr>
+            <tr>
+              <td>
+                <div class="game-info">
+                  <div class="game-thumb" style="background:rgba(255,107,53,0.08);">🚀</div>
+                  <div>
+                    <div class="game-name">Starfield</div>
+                    <div class="game-genre">Open World</div>
+                  </div>
+                </div>
+              </td>
+              <td style="font-family:'Orbitron',sans-serif;font-size:13px;color:var(--text-bright)">287</td>
+              <td>
+                <svg class="sparkline" viewBox="0 0 80 32">
+                  <polyline points="0,8 15,12 25,6 35,14 50,10 65,8 80,4" fill="none" stroke="#00e5ff" stroke-width="2"/>
+                </svg>
+              </td>
+              <td><span class="badge badge-new">NEW</span></td>
+            </tr>
+            <tr>
+              <td>
+                <div class="game-info">
+                  <div class="game-thumb" style="background:rgba(180,79,255,0.08);">⚔️</div>
+                  <div>
+                    <div class="game-name">Cyberpunk 2077</div>
+                    <div class="game-genre">RPG / Shooter</div>
+                  </div>
+                </div>
+              </td>
+              <td style="font-family:'Orbitron',sans-serif;font-size:13px;color:var(--text-bright)">198</td>
+              <td>
+                <svg class="sparkline" viewBox="0 0 80 32">
+                  <polyline points="0,12 15,16 25,22 35,18 50,20 65,22 80,26" fill="none" stroke="#ff6b35" stroke-width="2"/>
+                </svg>
+              </td>
+              <td><span class="badge badge-low">LOW STOCK</span></td>
+            </tr>
+            <tr>
+              <td>
+                <div class="game-info">
+                  <div class="game-thumb" style="background:rgba(0,255,135,0.08);">🏎️</div>
+                  <div>
+                    <div class="game-name">Forza Motorsport</div>
+                    <div class="game-genre">Racing</div>
+                  </div>
+                </div>
+              </td>
+              <td style="font-family:'Orbitron',sans-serif;font-size:13px;color:var(--text-bright)">142</td>
+              <td>
+                <svg class="sparkline" viewBox="0 0 80 32">
+                  <polyline points="0,14 15,16 25,14 35,18 50,22 65,20 80,28" fill="none" stroke="#ffd93d" stroke-width="2"/>
+                </svg>
+              </td>
+              <td><span class="badge badge-active">ACTIVE</span></td>
+            </tr>
+            <tr>
+              <td>
+                <div class="game-info">
+                  <div class="game-thumb" style="background:rgba(255,61,90,0.08);">🔫</div>
+                  <div>
+                    <div class="game-name">Battlefield 2042</div>
+                    <div class="game-genre">FPS</div>
+                  </div>
+                </div>
+              </td>
+              <td style="font-family:'Orbitron',sans-serif;font-size:13px;color:var(--text-bright)">89</td>
+              <td>
+                <svg class="sparkline" viewBox="0 0 80 32">
+                  <polyline points="0,6 15,10 25,8 35,14 50,18 65,20 80,24" fill="none" stroke="#ff3d5a" stroke-width="2"/>
+                </svg>
+              </td>
+              <td><span class="badge badge-out">OUT OF STOCK</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <!-- Donut + Categories -->
+      <div class="panel">
+        <div class="panel-head">
+          <div class="panel-title">Sales by Category</div>
+          <div class="panel-action">Details →</div>
+        </div>
+        <div class="donut-wrap">
+          <svg class="donut-svg" viewBox="0 0 180 180" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <filter id="d-glow">
+                <feGaussianBlur stdDeviation="3" result="blur"/>
+                <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
+              </filter>
+            </defs>
+            <circle cx="90" cy="90" r="70" fill="none" stroke="#1e2d3d" stroke-width="22"/>
+            <circle cx="90" cy="90" r="70" fill="none" stroke="#00e5ff" stroke-width="22"
+              stroke-dasharray="153.9 285.9" stroke-dashoffset="109.95"
+              transform="rotate(-90 90 90)" filter="url(#d-glow)"/>
+            <circle cx="90" cy="90" r="70" fill="none" stroke="#ff6b35" stroke-width="22"
+              stroke-dasharray="109.95 329.85" stroke-dashoffset="-43.95"
+              transform="rotate(-90 90 90)"/>
+            <circle cx="90" cy="90" r="70" fill="none" stroke="#b44fff" stroke-width="22"
+              stroke-dasharray="87.96 351.84" stroke-dashoffset="-153.9"
+              transform="rotate(-90 90 90)"/>
+            <circle cx="90" cy="90" r="70" fill="none" stroke="#00ff87" stroke-width="22"
+              stroke-dasharray="52.78 387.02" stroke-dashoffset="-241.86"
+              transform="rotate(-90 90 90)"/>
+            <circle cx="90" cy="90" r="70" fill="none" stroke="#ffd93d" stroke-width="22"
+              stroke-dasharray="35.18 404.62" stroke-dashoffset="-294.64"
+              transform="rotate(-90 90 90)"/>
+            <text x="90" y="85" text-anchor="middle" fill="#e8f4ff" font-family="Orbitron" font-size="20" font-weight="700">1,347</text>
+            <text x="90" y="102" text-anchor="middle" fill="#5a7a9a" font-family="Rajdhani" font-size="12">TOTAL SALES</text>
+          </svg>
+
+          <div class="donut-legend">
+            <div class="legend-item">
+              <div class="legend-dot" style="background:var(--cyan)"></div>
+              <div class="legend-name">RPG / Action</div>
+              <div class="legend-bar-track"><div class="legend-bar-fill" style="width:35%;background:var(--cyan)"></div></div>
+              <div class="legend-pct">35%</div>
+            </div>
+            <div class="legend-item">
+              <div class="legend-dot" style="background:var(--orange)"></div>
+              <div class="legend-name">FPS / Shooter</div>
+              <div class="legend-bar-track"><div class="legend-bar-fill" style="width:25%;background:var(--orange)"></div></div>
+              <div class="legend-pct">25%</div>
+            </div>
+            <div class="legend-item">
+              <div class="legend-dot" style="background:var(--purple)"></div>
+              <div class="legend-name">Racing</div>
+              <div class="legend-bar-track"><div class="legend-bar-fill" style="width:20%;background:var(--purple)"></div></div>
+              <div class="legend-pct">20%</div>
+            </div>
+            <div class="legend-item">
+              <div class="legend-dot" style="background:var(--green)"></div>
+              <div class="legend-name">Open World</div>
+              <div class="legend-bar-track"><div class="legend-bar-fill" style="width:12%;background:var(--green)"></div></div>
+              <div class="legend-pct">12%</div>
+            </div>
+            <div class="legend-item">
+              <div class="legend-dot" style="background:var(--yellow)"></div>
+              <div class="legend-name">Other</div>
+              <div class="legend-bar-track"><div class="legend-bar-fill" style="width:8%;background:var(--yellow)"></div></div>
+              <div class="legend-pct">8%</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
